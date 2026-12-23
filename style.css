@@ -35,15 +35,26 @@ body {
     object-fit: contain;
     /* object-position: top; */
 }
+.links {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
 .links a {
     background-color: rgb(4, 66, 4); 
     text-decoration: none;
     padding: 6px;
     border-radius: 50% ;
     color: white;
+    width: 32px;
+    height: 32px;
+    display: inline-block;
+    align-items: center;
+    text-align: center;
 }
 
 
 /* git add . 
-git commit -m "added the links on the bottom....."
+git commit -m "touched the links again....."
 git push */
